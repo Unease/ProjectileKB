@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.unease.projectilekb.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MixinFishingHook",
+		"MixinSnowball",
+		"MixinThrownEgg"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
